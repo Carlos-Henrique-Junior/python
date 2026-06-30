@@ -135,23 +135,6 @@ Este repositório faz parte da minha jornada de aprendizado em Python e tem como
 - Inteligência Artificial
 
 ---
-
-# 📈 Próximos Projetos
-
-- Sistema Bancário
-- Cadastro de Usuários
-- Agenda de Contatos
-- Jogo da Adivinhação
-- Jogo da Forca
-- Pedra, Papel e Tesoura
-- Calculadora Científica
-- Lista de Tarefas
-- CRUD em Python
-- Consumo de APIs
-- Automação com Python
-
----
-
 # 👨‍💻 Autor
 
 **Carlos Henrique Costa da Silva Junior**

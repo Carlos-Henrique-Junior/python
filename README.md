@@ -18,8 +18,6 @@ Neste repositório documento minha evolução na linguagem Python por meio de au
 - ✅ Aula 06 - Estruturas Condicionais
 - ✅ Aula 07 - Exercícios com Estruturas Condicionais
 - ✅ Aula 08 - Exercícios Práticos
-- ✅ Aula 09 - Estruturas de Repetição
-- ✅ Aula 10 - Exercícios com Estruturas de Repetição
 
 ---
 

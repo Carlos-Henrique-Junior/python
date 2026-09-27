@@ -66,29 +66,57 @@ Sistema simples que calcula a média do aluno e informa sua situação.
 
 ---
 
+## 📝 Anotações de Estudo (`pycodebr/Django Master/`)
+
+Anotações em Markdown dos módulos do curso, úteis para consulta e revisão rápida:
+
+- `Tipos-de-dados.md`
+- `operadores-logicos.md`
+- `Funcoes.md`
+- `Laco-repeticoes.md`
+- `listas-sets-tuplas-dicionarios.md`
+- `compressao-de-lista.md`
+- `POO.md`
+- `resumo-heranca-polimorfismo.md`
+- `Django.md`
+- `Python-pip-e-venv.md`
+- `variaveis-de-ambiente.md`
+
+---
+
 # 📂 Estrutura do Projeto
 
 ```text
 python/
+├── README.md
 └── pycodebr/
+    ├── Django Master/                      # anotações de estudo em Markdown
+    │   ├── Django.md
+    │   ├── Funcoes.md
+    │   ├── Laco-repeticoes.md
+    │   ├── POO.md
+    │   ├── Python-pip-e-venv.md
+    │   ├── Tipos-de-dados.md
+    │   ├── compressao-de-lista.md
+    │   ├── listas-sets-tuplas-dicionarios.md
+    │   ├── operadores-logicos.md
+    │   ├── resumo-heranca-polimorfismo.md
+    │   └── variaveis-de-ambiente.md
+    │
     └── LogicMaster/
         ├── Aula01.py
-        ├── Aula02.py         
+        ├── Aula02.py
         ├── Aula03.py
         ├── Aula04.py
         ├── Aula05.py
         ├── Aula06.py
         ├── Aula07.py
         ├── Aula08.py
-        ├── Aula09.py
-        ├── Aula10.py
         │
-        ├── Projetos/
-        │   ├── Calculadora-imc.py
-        │   ├── Vendas-carros.py
-        │   └── media-escolar.py
-        │
-        └── README.md
+        └── Projetos/
+            ├── Calculadora-imc.py
+            ├── Vendas-carros.py
+            └── media-escolar.py
 ```
 
 ---

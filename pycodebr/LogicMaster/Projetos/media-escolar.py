@@ -13,16 +13,16 @@ media = round(media, 2)
 
 # Exibe o resultado final na tela.
 # O str() é necessário para converter o valor matemático em texto e juntá-lo com a frase anterior.
-print ('Média final: ' + str(media))
+print('Média final: ' + str(media))
 
 # O bloco abaixo avalia a situação do aluno com base na nota final.
 if media >= 7:
     # Se a nota for 7 ou superior, a condição é atendida e o aluno passa direto.
-    print ('Aprovado')
+    print('Aprovado')
 elif media >= 5:
     # Se o código chegou aqui, significa que a nota é menor que 7. 
     # O "elif" verifica se, mesmo sendo menor que 7, ela ainda é igual ou maior que 5.
-    print ('Recuperação')
+    print('Recuperação')
 else:
     # O "else" captura qualquer nota que tenha sobrado, ou seja, tudo que for estritamente menor que 5.
-    print ('Reprovado')
+    print('Reprovado')

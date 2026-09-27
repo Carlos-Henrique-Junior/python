@@ -20,12 +20,12 @@ print(type(tem_carro))
 
 # str - (string = texto) Sempre entre '' ou "" 
 # int - inteiro = número inteiro 
-# float - ponto fluente = número decimal 
+# float - ponto flutuante = número decimal
 # boolean - True or False / Verdadeiro ou Falso (0 ou 1)
 
 # Tudo que está entre '' ou "" é string. 
 
 
-# Para declara a variavel é: 
+# Para declarar a variável é:
 
 # variável = (sinal de igual é recebe) e o tipo de variavel 

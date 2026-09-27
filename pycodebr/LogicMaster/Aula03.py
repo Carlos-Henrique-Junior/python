@@ -40,8 +40,14 @@ print(f"Multiplicação (*): {result_mult}")
 # NOME: Divisão (Corrigido da imagem)
 # FUNÇÃO (Refinada): Realiza a Divisão de ambos operandos (retornando um valor flutuante).
 # ==========================================
-result_div = num_1 / num_2
-print(f"Divisão (/): {result_div}")
+# OBSERVAÇÃO: se o segundo número for 0, a divisão por zero não existe.
+# Em vez de deixar o programa quebrar com um erro (ZeroDivisionError),
+# exibimos uma mensagem explicando o motivo.
+if num_2 == 0:
+    print("Divisão (/): impossível dividir por zero")
+else:
+    result_div = num_1 / num_2
+    print(f"Divisão (/): {result_div}")
 
 # ==========================================
 # OPERADOR: //
@@ -51,17 +57,25 @@ print(f"Divisão (/): {result_div}")
 #
 # Exemplo: 7 / 2 = 3.5, mas 7 // 2 = 3.
 # ==========================================
-result_divint = num_1 // num_2
-# ERRO DE VARIÁVEL CORRIGIDO AQUI: A variável no print original era 'result_divit' (faltava o 'n').
-print(f"Divisão Inteira (//): {result_divint}")
+# Mesma proteção contra a divisão por zero do operador /.
+if num_2 == 0:
+    print("Divisão Inteira (//): impossível dividir por zero")
+else:
+    result_divint = num_1 // num_2
+    # ERRO DE VARIÁVEL CORRIGIDO AQUI: A variável no print original era 'result_divit' (faltava o 'n').
+    print(f"Divisão Inteira (//): {result_divint}")
 
 # ==========================================
 # OPERADOR: %
 # NOME: Módulo
 # FUNÇÃO (Refinada): Retorna o resto da divisão de ambos operandos.
 # ==========================================
-result_modulo = num_1 % num_2
-print(f"Módulo (%): {result_modulo}")
+# O resto também não existe quando o divisor é 0.
+if num_2 == 0:
+    print("Módulo (%): impossível dividir por zero")
+else:
+    result_modulo = num_1 % num_2
+    print(f"Módulo (%): {result_modulo}")
 
 # ==========================================
 # OPERADOR: **

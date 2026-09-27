@@ -12,16 +12,16 @@ lucro = valor_venda - custo_total
 
 # Exibe o resumo financeiro na tela. 
 # A função str() converte os números calculados de volta para texto para que possam ser combinados com a frase "R$ ".
-print ('Custo total: R$ ' + str(custo_total))
-print ('Lucro obtido: R$ ' + str(lucro))
+print('Custo total: R$ ' + str(custo_total))
+print('Lucro obtido: R$ ' + str(lucro))
 
 # Avalia o valor final do lucro para determinar o desfecho do negócio.
 if lucro > 0:
     # Se o número for positivo (maior que zero), significa que sobrou dinheiro.
-    print ('Resultado: Lucro na venda!')
+    print('Resultado: Lucro na venda!')
 elif lucro < 0:
     # Se o número for negativo (menor que zero), os custos foram maiores que a venda.
-    print ('Resultado: Prejuízo na venda!')
+    print('Resultado: Prejuízo na venda!')
 else:
     # O "else" cobre o único cenário restante (lucro igual a zero), onde não se ganha nem se perde.
-    print ('Resultado: Empate!')
+    print('Resultado: Empate!')
